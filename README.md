@@ -74,6 +74,7 @@
 - **[PyEphem](https://pypi.org/project/ephem/)** - A library for astronomy computations, including satellite tracking.
 - **[GMAT (General Mission Analysis Tool)](https://gmat.gsfc.nasa.gov/)** - An open-source tool for space mission analysis and design.
 - **[SPICE Toolkit](https://naif.jpl.nasa.gov/naif/)** - A library for computing geometric and other parameters in space science.
+- **[Second-Shadow](https://github.com/nazeeh111/Second-Shadow)** - Stellar occultation campaign planner and null-result exclusion checker for asteroid moon searches.
 
 ## Educational Resources
 
