@@ -29,6 +29,7 @@
 - **[NASA Open APIs](https://api.nasa.gov/)** - A collection of APIs from NASA, including imagery, Mars rover data, exoplanet databases, and more.
 - **[ESA Open Data Portal](https://www.esa.int/Applications/Observing_the_Earth/Access_to_data)** - Provides access to European Space Agency data for Earth observation and planetary science.
 - **[OpenSpaceData](https://www.openspacedata.org/)** - A hub for open space-related data from various organizations.
+- **[de440s-eclipse-2027](https://github.com/nderkowski/de440s-eclipse-2027)** - Open CC BY 4.0 static dataset (CSV/JSON) and Python CLI lookup tool for the 2 August 2027 total solar eclipse: contact times, totality duration, Sun altitude/azimuth, path-edge distance and August cloud cover for 392 towns, computed from NASA JPL DE440s.
 
 ## Satellite Imagery APIs
 
